@@ -1,0 +1,14 @@
+1. How many times did you check the temperature before Git found the bug?
+I checked the temperature about 3–4 times using git bisect good/bad.
+
+2. If you had 100 commits instead of 7, about how many checks would bisect need?
+About 7 checks because git bisect uses binary search (log₂(n)).
+
+3. How is bisect different from manually checking each commit?
+Bisect is much faster because it automatically narrows down the problem instead of checking every commit one by one.
+
+4. When would git bisect be most useful in real projects?
+It is useful when there are many commits and you need to quickly find which commit introduced a bug.
+
+5. What information do you need to start a bisect session?
+You need one known good commit and one known bad commit.
